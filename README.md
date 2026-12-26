@@ -1,8 +1,8 @@
 # Funniest One-Line World Prediction for 2030
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
-[![Python 3](https://img.shields.io/badge/Python-3-yellow.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
+[![rank](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/bigmaster959-new/world-prediction-2030/rank.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
+[![reward](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/bigmaster959-new/world-prediction-2030/reward.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
 
 A single original one-line prediction for the world in 2030, written by
 `main.py` (pure Python standard library) to `/output/entry.txt`.
